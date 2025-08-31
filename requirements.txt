@@ -1,0 +1,11 @@
+
+---
+
+## 📄 `requirements.txt`
+These are the Python libraries you used:
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
